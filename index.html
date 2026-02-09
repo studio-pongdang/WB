@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FDFBF7">
+    <title>WHITE BUBBLE | 화이트 버블</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="frostOverlay"></div>
+
+    <div class="cursor-dot"></div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-text">WHITE BUBBLE</span>
+            <div class="progress-bar-bg">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="snowCanvas"></canvas>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <p class="subtitle fade-element">2025.11.22 SAT PM 9:30</p>
+            <h1 class="main-title fade-element">WHITE<br>BUBBLE</h1>
+            <div class="scroll-indicator fade-element">
+                <span>SCROLL DOWN</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro-section">
+            <div class="container">
+                <p class="text-reveal">차갑고 고요한 거리,</p>
+                <p class="text-reveal">갑작스러운 한파와 쏟아지는 첫눈.</p>
+                <br>
+                <p class="text-reveal highlight">그리고 이곳,</p>
+                <h2 class="section-title text-reveal">따뜻한 공기와<br>라벤더 향기가 머무는 곳.</h2>
+                <p class="desc-text text-reveal">
+                    건조기가 돌아가는 규칙적인 백색 소음이<br>
+                    지친 하루의 끝을 위로하는 24시 코인 빨래방.
+                </p>
+            </div>
+        </section>
+
+        <section class="scenario-section">
+            <div class="glass-card text-reveal">
+                <h3>The First Snow</h3>
+                <p>
+                    꾸벅꾸벅 졸던 그녀가 책을 떨어뜨린 순간,<br>
+                    정적을 깨고 예기치 않은 마법이 시작됩니다.
+                </p>
+                <p class="dialogue type-effect" data-text='"어... 눈이다...!"'></p>
+                <p>
+                    유리창 너머 펑펑 쏟아지는 함박눈.<br>
+                    그리고 유리창에 비친 당신과 눈이 마주친 순간.
+                </p>
+            </div>
+        </section>
+
+        <section class="location-section">
+            <div class="container">
+                <div class="location-header text-reveal">
+                    <span class="badge">LOCATION</span>
+                    <h2 class="section-title">WHITE BUBBLE</h2>
+                </div>
+
+                <div class="location-image-wrapper text-reveal">
+                    <img src="images/00_BG_1.png" alt="화이트 버블 내부" class="location-img">
+                </div>
+
+                <div class="location-info-grid">
+                    <div class="loc-item text-reveal">
+                        <h4>Atmosphere</h4>
+                        <p>화이트 & 우드 톤의 인테리어.<br>따뜻한 노란 펜던트 조명과<br>은은하게 빛나는 네온사인.</p>
+                    </div>
+                    <div class="loc-item text-reveal">
+                        <h4>Sound & Scent</h4>
+                        <p>규칙적인 건조기의 백색 소음.<br>코끝을 스치는 포근한<br>라벤더 섬유유연제 향기.</p>
+                    </div>
+                    <div class="loc-item text-reveal">
+                        <h4>Facilities</h4>
+                        <p>대형 세탁기/건조기 각 4대.<br>중앙의 긴 원목 테이블과<br>바운스 자판기, 커피 머신.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="character-section">
+            <div class="container">
+                <span class="badge text-reveal">DESIGN STUDENT</span>
+                <h2 class="char-name text-reveal">한예리 (Han Yeri)</h2>
+
+                <div class="char-grid">
+                    <div class="char-photo-area text-reveal">
+                        <div class="photo-frame">
+                            <div class="speech-bubble" id="yeriSpeech">흐익?!</div>
+                            <img src="yeri_profile.png" alt="한예리" class="char-img" id="yeriImg">
+                        </div>
+                    </div>
+
+                    <div class="char-text-area">
+                        <div class="char-info text-reveal">
+                            <ul>
+                                <li><strong>Age</strong> 22세</li>
+                                <li><strong>Major</strong> 한예종 시각디자인</li>
+                                <li><strong>MBTI</strong> INFJ (선의의 옹호자)</li>
+                                <li><strong>Vibe</strong> 청순함, 도자기 피부, 회안(灰眼)</li>
+                            </ul>
+                        </div>
+
+                        <div class="char-desc text-reveal">
+                            <p>
+                                <strong>"아... 저 진짜 안 졸았거든요... 잠깐 눈 감은 건데..."</strong>
+                            </p>
+                            <p>
+                                겉모습은 차가운 도시 여자 같지만,<br>
+                                사실은 걷다가 자기 발에 걸려 넘어지는 허당.<br>
+                                거절을 못 하는 평화주의자이자,<br>
+                                <span class="spoiler-text">당신과의 우연을 운명이라 믿고 싶은</span><br>
+                                반전 매력의 소유자.
+                            </p>
+                            <p class="small-note">*최애: 쿄라쿠 슌스이 / 차애: 코요테 스타크 (어른의 여유를 동경함)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="cta-section">
+        <div class="container">
+            <p class="cta-desc text-reveal">이야기는 여기서 시작됩니다.</p>
+            <a href="https://crack.wrtn.ai/detail/6980bb4ba53964028e994899" class="start-btn text-reveal">
+                <span>ENTER WHITE BUBBLE</span>
+                <div class="liquid"></div>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 WHITE BUBBLE. All rights reserved.</p>
+        <p>A Healing Story Universe.</p>
+    </footer>
+
+    <audio id="bgm" src="winter_poem.mp3" loop></audio>
+
+    <div id="musicPlayer" class="fade-element">
+        <button id="playBtn">
+            <svg class="icon-play" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M8 5v14l11-7z" />
+            </svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" style="display:none;">
+                <path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+            </svg>
+        </button>
+        <div class="track-info">
+            <span class="song-title">Winter Poem</span>
+            <span class="artist-name">Kang Hye-won</span>
+        </div>
+        <div class="volume-control">
+            <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.5">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
